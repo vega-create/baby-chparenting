@@ -118,7 +118,7 @@ A **comfort object** -- a small blanket, a stuffed animal, or even an item with 
 
 ### 6. Build Trust with Caregivers Gradually
 
-For daycare or nanny transitions:
+For daycare or nanny transitions (a [babysitter information sheet](/blog/babysitter-information-sheet/) helps the new person follow your routine):
 
 - Schedule **short visits** before the official start date
 - Stay with your child during initial visits, gradually reducing your presence
