@@ -1,13 +1,10 @@
 import { useState } from "react";
 
+// Every row is stated on the AAP page "Amount and Schedule of Baby Formula Feedings" (HealthyChildren.org).
 const AGE_DATA = [
-  { label: "Newborn (0-2 weeks)", minAge: 0, maxAge: 0.5, ozPerFeed: "1-2", feedsPerDay: "8-12", interval: "2-3 hrs", notes: "Feed on demand; colostrum in first days" },
-  { label: "2-4 weeks", minAge: 0.5, maxAge: 1, ozPerFeed: "2-3", feedsPerDay: "8-10", interval: "2-3 hrs", notes: "Stomach still very small" },
-  { label: "1-2 months", minAge: 1, maxAge: 2, ozPerFeed: "3-4", feedsPerDay: "7-8", interval: "2.5-3.5 hrs", notes: "Starting to take more per feed" },
-  { label: "2-4 months", minAge: 2, maxAge: 4, ozPerFeed: "4-5", feedsPerDay: "6-7", interval: "3-4 hrs", notes: "More efficient feeding" },
-  { label: "4-6 months", minAge: 4, maxAge: 6, ozPerFeed: "5-6", feedsPerDay: "5-6", interval: "3-4 hrs", notes: "May start solids around 6 months" },
-  { label: "6-9 months", minAge: 6, maxAge: 9, ozPerFeed: "6-7", feedsPerDay: "4-5", interval: "4-5 hrs", notes: "Solids supplement but milk is primary nutrition" },
-  { label: "9-12 months", minAge: 9, maxAge: 12, ozPerFeed: "7-8", feedsPerDay: "3-4", interval: "4-6 hrs", notes: "Increasing solids, milk still important" },
+  { label: "First week", minAge: -1, maxAge: -1, perFeed: "no more than about 1-2 oz (30-60 ml)", how: "On demand, whenever baby shows hunger" },
+  { label: "End of the first month", minAge: 1, maxAge: 2, perFeed: "at least 3-4 oz (up to 120 ml)", how: "About every 3 to 4 hours" },
+  { label: "By 6 months", minAge: 6, maxAge: 7, perFeed: "6-8 oz (180-240 ml)", how: "4 or 5 feedings in 24 hours" },
 ];
 
 export default function BottleCalculator() {
@@ -33,12 +30,12 @@ export default function BottleCalculator() {
   else if (ageMonths < 9) feedsPerDay = 5;
   else feedsPerDay = 4;
 
-  const ozPerBottle = Math.round((totalDailyOz / feedsPerDay) * 10) / 10;
+  // Cap at about 32 oz per day (AAP)
+  const cappedDailyOz = Math.min(totalDailyOz, 32);
+
+  const ozPerBottle = Math.round((cappedDailyOz / feedsPerDay) * 10) / 10;
   const mlPerBottle = Math.round(ozPerBottle * 29.5735);
   const intervalHrs = Math.round((24 / feedsPerDay) * 10) / 10;
-
-  // Cap at 32 oz per day (common max)
-  const cappedDailyOz = Math.min(totalDailyOz, 32);
 
   return (
     <div className="card">
@@ -120,9 +117,9 @@ export default function BottleCalculator() {
         <div className="p-3 bg-blue-50 rounded-xl mb-6 text-sm text-[#1E293B]">
           <p className="font-semibold text-[#1D4ED8] mb-1">Breast Milk Note:</p>
           <p>
-            Breast milk intake stays relatively constant at about 25 oz (750 ml) per day between months 1-6,
-            regardless of baby's weight. The formula (2.5 oz/lb) is more accurate for formula-fed babies.
-            Breastfed babies self-regulate intake efficiently.
+            The 2.5 oz per pound guide is written for formula. Breastfed babies usually take smaller,
+            more frequent feedings, so use these numbers only as a rough starting point for pumped
+            bottles and follow your baby's hunger and fullness cues.
           </p>
         </div>
       )}
@@ -131,7 +128,7 @@ export default function BottleCalculator() {
         <div className="p-3 bg-yellow-50 border-2 border-yellow-200 rounded-xl mb-6 text-sm text-[#1E293B]">
           <p className="font-semibold mb-1">Note:</p>
           <p>
-            Most babies should not exceed 32 oz (960 ml) of formula per day. The calculated amount
+            Babies should usually drink no more than an average of about 32 oz (960 ml) of formula in 24 hours. The calculated amount
             ({totalDailyOz} oz) has been capped. Consult your pediatrician for personalized guidance.
           </p>
         </div>
@@ -152,19 +149,15 @@ export default function BottleCalculator() {
               <tr className="text-left border-b-2 border-blue-100">
                 <th className="py-2 px-2 text-[#1E293B]">Age</th>
                 <th className="py-2 px-2 text-[#1E293B]">Per Feed</th>
-                <th className="py-2 px-2 text-[#1E293B]">Feeds/Day</th>
-                <th className="py-2 px-2 text-[#1E293B]">Interval</th>
-                <th className="py-2 px-2 text-[#1E293B] hidden sm:table-cell">Notes</th>
+                <th className="py-2 px-2 text-[#1E293B]">How Often</th>
               </tr>
             </thead>
             <tbody>
               {AGE_DATA.map((row, i) => (
                 <tr key={i} className={`border-b border-blue-50 hover:bg-blue-50 ${ageMonths >= row.minAge && ageMonths < row.maxAge ? "bg-blue-50 font-semibold" : ""}`}>
                   <td className="py-2 px-2 text-[#3B82F6]">{row.label}</td>
-                  <td className="py-2 px-2 text-[#1E293B]">{row.ozPerFeed} oz</td>
-                  <td className="py-2 px-2 text-[#1E293B]">{row.feedsPerDay}</td>
-                  <td className="py-2 px-2 text-[#1E293B]">{row.interval}</td>
-                  <td className="py-2 px-2 text-[#9CA3AF] text-xs hidden sm:table-cell">{row.notes}</td>
+                  <td className="py-2 px-2 text-[#1E293B]">{row.perFeed}</td>
+                  <td className="py-2 px-2 text-[#1E293B]">{row.how}</td>
                 </tr>
               ))}
             </tbody>
@@ -173,7 +166,8 @@ export default function BottleCalculator() {
       )}
 
       <p className="mt-6 text-xs text-[#9CA3AF] italic text-center">
-        Based on standard pediatric guidelines (2.5 oz per pound per day for formula).
+        Based on the American Academy of Pediatrics guide of about 2.5 oz of formula per pound per day,
+        up to about 32 oz. Feeds per day is an estimate used to split the daily amount into bottles.
         Always follow your pediatrician's personalized recommendations for your baby.
       </p>
     </div>
