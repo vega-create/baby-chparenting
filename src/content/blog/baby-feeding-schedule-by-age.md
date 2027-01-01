@@ -112,6 +112,8 @@ The newborn period involves the most frequent feeding. Your baby's stomach is ti
 | 2:00 AM | Breast milk or 2 oz formula |
 | 4:30 AM | Breast milk or 2 oz formula |
 
+To keep track of it all, print our [newborn feeding and diaper log](/blog/newborn-feeding-diaper-log/).
+
 **Note:** This is approximate. Newborn feeding times are highly variable, and cluster feeding (frequent feeds grouped together, especially in the evening) is normal and healthy.
 
 ## 1 to 3 Months Feeding Schedule

@@ -7,6 +7,7 @@ import PregnancySiteCTA from "../components/PregnancySiteCTA.astro";
 import EditorialNotice from "../components/EditorialNotice.astro";
 import ArticleByline from "../components/ArticleByline.astro";
 import RelatedArticles from "../components/RelatedArticles.astro";
+import DownloadCard from "../components/DownloadCard.astro";
 import AdSense from "../components/AdSense.astro";
 import { siteConfig } from "../../site.config";
 
@@ -23,6 +24,7 @@ interface Props {
   imageCredit?: string;
   headings: { depth: number; slug: string; text: string }[];
   slug: string;
+  download?: { file: string; preview: string; title: string; pages: number; wide?: boolean; inside: string[] };
 }
 
 const {
@@ -38,6 +40,7 @@ const {
   imageCredit,
   headings,
   slug,
+  download,
 } = Astro.props;
 
 const categoryLabels: Record<string, string> = {
@@ -142,6 +145,8 @@ const articleSchema = {
 
     <div class="lg:grid lg:grid-cols-[1fr_250px] lg:gap-12">
       <div class="article-content">
+        {download && <DownloadCard {...download} />}
+
         <EditorialNotice />
 
         {/* 廣告：文章開頭（2026-10-22 起。這站每千次廣告曝光的收益比 learn 高，但之前文章頁一個廣告都沒放） */}

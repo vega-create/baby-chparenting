@@ -1,0 +1,21 @@
+---
+/** Free PDF box at the top of an article (frontmatter `download`). */
+interface Props { file: string; preview: string; title: string; pages: number; wide?: boolean; inside: string[] }
+const { file, preview, title, pages, wide = false, inside } = Astro.props;
+---
+<aside aria-label={`Download: ${title}`} class="not-prose google-anno-skip my-6 rounded-2xl border border-blue-200 bg-blue-50 p-5">
+  <div class="grid items-start gap-5 sm:grid-cols-[170px_1fr]">
+    <a href={file} target="_blank" rel="noopener" class="mx-auto block w-full max-w-[200px]">
+      <img src={preview} alt={`Preview of page 1: ${title}`} width={wide ? 990 : 765} height={wide ? 765 : 990} loading="eager" class="!m-0 w-full rounded-md border border-black/10 shadow-sm" />
+    </a>
+    <div class="min-w-0">
+      <p class="!m-0 text-sm opacity-75">{`Free PDF, ${pages} pages, US Letter`}</p>
+      <p class="!mb-0 !mt-1 font-[family-name:var(--font-display)] text-[#1D4ED8] text-2xl font-bold leading-tight">{title}</p>
+      <ul class="!mb-0 !mt-3 !list-none !pl-0 text-sm leading-6">{inside.map((i) => <li class="!m-0 flex gap-2"><span aria-hidden="true">✓</span><span>{i}</span></li>)}</ul>
+      <div class="mt-4 flex flex-wrap items-center gap-3">
+        <a href={file} download class="btn-primary !text-white">Download the PDF</a>
+        <span class="text-xs opacity-75">No sign-up needed.</span>
+      </div>
+    </div>
+  </div>
+</aside>

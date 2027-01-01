@@ -24,6 +24,17 @@ const blog = defineCollection({
       .enum(["stock", "author", "licensed"])
       .optional()
       .default("stock"),
+    /** Free PDF shown as a box at the top of the article. Built by scripts/printables/make_forms.py */
+    download: z
+      .object({
+        file: z.string().startsWith("/"),
+        preview: z.string().startsWith("/"),
+        title: z.string(),
+        pages: z.number(),
+        wide: z.boolean().optional().default(false),
+        inside: z.array(z.string()).default([]),
+      })
+      .optional(),
     draft: z.boolean().optional().default(false),
   }),
 });
