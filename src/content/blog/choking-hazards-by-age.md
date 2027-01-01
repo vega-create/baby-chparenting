@@ -1,6 +1,6 @@
 ---
 title: "Choking Hazards by Age: Foods to Avoid (2026)"
-description: "Complete pediatric list of choking hazards by age — foods to avoid for babies and toddlers, safe preparation tips, and what to do in a choking emergency."
+description: "Complete list of choking hazards by age — foods to avoid for babies and toddlers, safe preparation tips, and what to do in a choking emergency."
 publishDate: 2026-06-13
 lastReviewed: 2026-04-23
 slug: "choking-hazards-by-age"

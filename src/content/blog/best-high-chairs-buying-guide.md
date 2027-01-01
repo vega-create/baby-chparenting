@@ -1,7 +1,7 @@
 ---
 title: "Best High Chairs for Babies 2026: Complete Buying Guide"
 slug: best-high-chairs-buying-guide
-description: "A comprehensive guide to choosing the best high chair for your baby. Compare full-size, convertible, clip-on, and booster high chairs with expert safety tips, key features to look for, and top picks by category."
+description: "A comprehensive guide to choosing the best high chair for your baby. Compare full-size, convertible, clip-on, and booster high chairs with safety tips, key features to look for, and top picks by category."
 publishDate: 2026-03-22
 lastReviewed: 2026-04-23
 category: feeding

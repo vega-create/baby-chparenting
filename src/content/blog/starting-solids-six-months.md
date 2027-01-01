@@ -1,6 +1,6 @@
 ---
 title: "Starting Solids at 6 Months: Complete Pediatric Guide"
-description: "A pediatric guide to starting solids at 6 months — readiness signs, first foods, allergen introduction, portions, and safety tips backed by AAP & CDC."
+description: "A guide to starting solids at 6 months — readiness signs, first foods, allergen introduction, portions, and safety tips backed by AAP & CDC."
 publishDate: 2026-06-09
 lastReviewed: 2026-04-23
 slug: "starting-solids-six-months"

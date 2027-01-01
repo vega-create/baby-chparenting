@@ -1,6 +1,6 @@
 ---
 title: "How Much Milk Should Baby Drink by Age (0-12 Mo)"
-description: "Pediatric guide to how much breast milk or formula babies need from newborn to 12 months — daily ounces, feeding frequency, and signs of adequate intake."
+description: "Guide to how much breast milk or formula babies need from newborn to 12 months — daily ounces, feeding frequency, and signs of adequate intake."
 publishDate: 2026-06-11
 lastReviewed: 2026-04-23
 slug: "how-much-milk-by-age"

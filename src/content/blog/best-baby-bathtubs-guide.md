@@ -1,7 +1,7 @@
 ---
 title: "Best Baby Bathtubs 2026: Safe and Easy Bath Time"
 slug: best-baby-bathtubs-guide
-description: "A comprehensive guide to choosing the best baby bathtub for your little one. Learn about infant sling tubs, convertible tubs, foldable options, safety rules, and bath time tips from a pediatric perspective."
+description: "A comprehensive guide to choosing the best baby bathtub for your little one. Learn about infant sling tubs, convertible tubs, foldable options, safety rules, and bath time tips."
 publishDate: 2026-03-12
 lastReviewed: 2026-04-23
 category: "gear"

@@ -1,7 +1,7 @@
 ---
 title: "Common Baby Feeding Problems and How to Solve Them"
 slug: common-feeding-problems-solutions
-description: "Expert guide to the most common baby feeding problems including reflux, colic, tongue tie, nipple confusion, slow weight gain, and food refusal. Learn what causes them, when to worry, and how to solve each issue."
+description: "A guide to the most common baby feeding problems including reflux, colic, tongue tie, nipple confusion, slow weight gain, and food refusal. Learn what causes them, when to worry, and how to solve each issue."
 publishDate: 2026-04-10
 lastReviewed: 2026-04-23
 category: feeding

@@ -1,6 +1,6 @@
 ---
 title: "First Words: When Babies Talk & How to Encourage"
-description: "When do babies say their first word? A pediatric speech timeline from cooing to first sentences, plus evidence-based ways to encourage early talking."
+description: "When do babies say their first word? A speech timeline from cooing to first sentences, plus evidence-based ways to encourage early talking."
 publishDate: 2026-06-15
 lastReviewed: 2026-04-23
 slug: "first-words-timeline"

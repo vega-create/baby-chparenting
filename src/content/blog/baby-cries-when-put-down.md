@@ -1,6 +1,6 @@
 ---
 title: "Baby Cries When Put Down: 7 Reasons & Fixes by Age"
-description: "Why your baby cries the moment you put them down — Moro reflex, separation anxiety, and 7 age-by-age fixes that actually work. Pediatrician-reviewed."
+description: "Why your baby cries the moment you put them down — Moro reflex, separation anxiety, and 7 age-by-age fixes that actually work."
 publishDate: 2026-04-10
 lastReviewed: 2026-04-23
 slug: "baby-cries-when-put-down"

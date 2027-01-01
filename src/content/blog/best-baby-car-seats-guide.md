@@ -7,7 +7,7 @@ category: gear
 author: "Vega Lin"
 image: https://images.pexels.com/photos/30739458/pexels-photo-30739458.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750
 tags: ["car seats", "baby safety", "rear-facing", "convertible car seat", "infant car seat", "NHTSA", "LATCH system", "travel"]
-description: "A pediatrician-reviewed guide to the best baby car seats of 2026, covering safety ratings, installation methods, rear-facing guidelines, and when to transition between car seat types."
+description: "A guide to the best baby car seats of 2026, covering safety ratings, installation methods, rear-facing guidelines, and when to transition between car seat types."
 gear:
   heading: "Three infant car seats to compare"
   asins: ["B09LKZFKGD", "B07CVCHKTT", "B0B6LRBX5D"]

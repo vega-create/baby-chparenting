@@ -1,7 +1,7 @@
 {
   "name": "Baby Care Guide",
   "short_name": "Baby Guide",
-  "description": "Complete baby care guide with expert articles on sleep, feeding, development, and essential gear for new parents.",
+  "description": "Complete baby care guide with articles on sleep, feeding, development, and essential gear for new parents.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#F8FAFC",

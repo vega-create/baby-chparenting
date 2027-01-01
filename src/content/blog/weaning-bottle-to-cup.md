@@ -1,6 +1,6 @@
 ---
 title: "Weaning from Bottle to Sippy Cup: Step-by-Step"
-description: "How to wean baby from bottle to sippy cup or open cup — best age to start, types of cups, gradual transition steps, and pediatric advice for stubborn drinkers."
+description: "How to wean baby from bottle to sippy cup or open cup — best age to start, types of cups, gradual transition steps, and tips for stubborn drinkers."
 publishDate: 2026-06-12
 lastReviewed: 2026-04-23
 slug: "weaning-bottle-to-cup"
