@@ -8,6 +8,9 @@ category: "gear"
 author: "Vega Lin"
 image: "https://images.pexels.com/photos/914253/pexels-photo-914253.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750"
 tags: ["baby bathtubs", "bath safety", "baby gear", "newborn care", "bath time", "baby hygiene"]
+gear:
+  heading: "Two newborn bath options to compare"
+  asins: ["B07FK7BG98", "B008VWVS14"]
 ---
 
 For most families the best baby bathtub is a convertible tub with a removable newborn sling or insert: it keeps a newborn's head above the water with both of your hands free, then converts to a sit-up tub that lasts to 24 months or beyond. Choose a foldable tub instead if you have a small bathroom or travel often, and remember that newborns start with sponge baths before moving to a tub at all. Whatever you buy, the three rules that matter are never leave your baby alone in the water, keep the bath at about 100°F (37.8°C), and use only about two inches of water for infants. For more essential gear, see our [nursery essentials checklist](/blog/baby-nursery-essentials-checklist/).
@@ -110,6 +113,8 @@ A drain plug at the bottom of the tub makes emptying the water much easier than 
 - **Smooth edges:** No rough seams that could irritate baby's skin
 - **Hook or loop for hanging:** Allows the tub to dry between uses
 - **Built-in rinse cup holder:** Keeps bathing supplies within reach
+
+<div data-gear-slot></div>
 
 ## Bath Safety Rules Every Parent Must Follow
 

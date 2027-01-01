@@ -8,6 +8,9 @@ category: "gear"
 author: "Vega Lin"
 image: "https://images.pexels.com/photos/6849558/pexels-photo-6849558.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750"
 tags: ["diaper bags", "baby gear", "parenting essentials", "travel with baby", "baby registry"]
+gear:
+  heading: "Two backpack diaper bags to compare"
+  asins: ["B07C3SWZXK", "B0731TBBWF"]
 ---
 
 A backpack diaper bag is the best choice for most parents: hands-free, evenly weighted, and roomy enough for two kids' worth of gear, with an insulated bottle pocket, a wipe-clean lining, an included changing pad, and stroller clips as the features worth paying for. Totes win on quick access and style, messengers on easy reach, and convertibles try to do all of it. It will be one of the most-used things you own in the first few years, so buy for the life you will have, not the one you have this month.
@@ -85,6 +88,8 @@ Many parents use the diaper bag as a work bag, too. A padded laptop sleeve (fitt
 | Weight distribution | Excellent | One shoulder | One shoulder | Varies |
 | Typical price range | $30-$180 | $40-$250 | $25-$120 | $50-$200 |
 | Best for travel | Yes | Moderate | No | Yes |
+
+<div data-gear-slot></div>
 
 ## What to Pack in Your Diaper Bag: The Complete Checklist
 
