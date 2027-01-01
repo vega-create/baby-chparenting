@@ -1,9 +1,9 @@
 export const siteConfig = {
   name: "Baby Care Guide",
-  tagline: "Trusted by Parents. Loved by Babies.",
+  tagline: "Gentle Guides for New Parents.",
   shortTagline: "Complete Baby Care Guide",
   description:
-    "Baby care guides covering sleep training, feeding, development milestones, and essential gear. Trusted by thousands of new parents.",
+    "Baby care guides covering sleep training, feeding, development milestones, and essential gear.",
   url: "https://baby.chparenting.com",
   lang: "en",
   locale: "en_US",
