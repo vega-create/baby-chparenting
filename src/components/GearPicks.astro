@@ -1,0 +1,56 @@
+---
+/**
+ * 一組 Amazon 商品卡，上方固定帶揭露句（每個有聯盟連結的區塊都必須有，不要拿掉）。
+ * 不顯示價格、不用 Amazon 商品圖；規則見 src/data/gear.ts。
+ */
+import { AMAZON_DISCLOSURE, BUDGET_LABEL, amazonUrl, getGear } from "../data/gear";
+interface Props { heading: string; asins: string[] }
+const { heading, asins } = Astro.props;
+const list = getGear(asins);
+---
+
+<section class="gear-picks" data-gear-picks>
+  <p class="gear-disclosure">{AMAZON_DISCLOSURE}</p>
+  <p class="gear-heading">{heading}</p>
+  <div class="gear-grid">
+    {list.map((item) => (
+      <div class="gear-card">
+        <span class="gear-budget">{BUDGET_LABEL[item.budget]}</span>
+        <p class="gear-name">{item.name}</p>
+        <p class="gear-blurb">{item.blurb}</p>
+        <a class="gear-btn" href={amazonUrl(item.asin)} target="_blank" rel="sponsored nofollow noopener" data-asin={item.asin}>
+          See today's price on Amazon
+        </a>
+      </div>
+    ))}
+  </div>
+  <p class="gear-note">Chosen from product information, not hands-on testing. Budget bands were last checked in December 2026.</p>
+</section>
+
+<script is:inline>
+  // 點擊追蹤（GA4 amazon_click，跟 pregnancy、faith 站同名）
+  if (!window.__gearClickBound) {
+    window.__gearClickBound = true;
+    document.addEventListener("click", function (e) {
+      var a = e.target && e.target.closest ? e.target.closest("a[data-asin]") : null;
+      if (a && typeof window.gtag === "function") {
+        window.gtag("event", "amazon_click", { asin: a.getAttribute("data-asin"), page_path: location.pathname });
+      }
+    });
+  }
+</script>
+
+<style is:global>
+  .gear-picks { margin: 2rem 0; padding: 1.25rem; background: #f4f8fd; border: 1px solid #dbeafe; border-radius: 1.25rem; }
+  .gear-picks .gear-disclosure, .gear-picks .gear-note { font-size: 0.8125rem; line-height: 1.5; color: #5a6f89; margin: 0; }
+  .gear-picks .gear-note { margin-top: 0.9rem; }
+  .gear-picks .gear-heading { font-family: var(--font-display); font-size: 1.3rem; line-height: 1.3; font-weight: 700; color: #1e3a5f; margin: 0.3rem 0 1rem; }
+  .gear-picks .gear-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); }
+  .gear-picks .gear-card { display: flex; flex-direction: column; align-items: flex-start; background: #fff; border: 1px solid #dbeafe; border-radius: 1rem; padding: 1rem; }
+  .gear-picks .gear-budget { font-size: 0.75rem; font-weight: 600; color: #1d4ed8; background: #eff6ff; border-radius: 999px; padding: 0.15rem 0.6rem; }
+  .gear-picks .gear-name { font-size: 1rem; line-height: 1.35; font-weight: 700; color: #1e3a5f; margin: 0.6rem 0 0.4rem; }
+  .gear-picks .gear-blurb { flex: 1; font-size: 0.875rem; line-height: 1.55; color: #475569; margin: 0 0 1rem; }
+  .gear-picks a.gear-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 44px; padding: 0.5rem 0.9rem; background: #1d4ed8; color: #fff; font-size: 0.875rem; font-weight: 700; line-height: 1.3; text-align: center; text-decoration: none; border-radius: 999px; }
+  .gear-picks a.gear-btn:hover { background: #1e40af; color: #fff; }
+  @media print { .gear-picks { display: none; } }
+</style>

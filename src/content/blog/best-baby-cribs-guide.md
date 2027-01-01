@@ -8,6 +8,9 @@ author: "Vega Lin"
 image: https://images.pexels.com/photos/6393168/pexels-photo-6393168.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750
 tags: ["cribs", "safe sleep", "nursery", "baby furniture", "CPSC", "convertible crib", "crib safety", "crib mattress"]
 description: "A pediatrician's guide to choosing the safest baby crib in 2026. Covers CPSC safety standards, crib types, safe sleep guidelines, mattress fit, and when to transition to a toddler bed."
+gear:
+  heading: "A crib and a bedside bassinet to compare"
+  asins: ["B00LFP61PW", "B09WF3CNGS"]
 ---
 
 Any new crib sold in the United States since June 2011 meets the CPSC's current standard (16 CFR 1219), so the safest crib is a new, non-drop-side crib with slats no more than 2 3/8 inches apart, a firm mattress that fits with no gap, and nothing inside but a fitted sheet. Prefer JPMA-certified and GREENGUARD Gold-certified models, and avoid used cribs made before 2011 or any crib with missing hardware. The crib is where your baby will spend more time than anywhere else in the first two years, so this is about the safest possible sleep space, not the most beautiful nursery furniture.
@@ -167,6 +170,8 @@ Where you place the crib matters for safety:
 - **On a flat, stable surface.** Never place a crib on thick carpet that could cause instability.
 
 For room-sharing (recommended by the AAP for at least the first 6 months), place the crib or bassinet next to your bed within arm's reach but on a separate sleep surface.
+
+<div data-gear-slot></div>
 
 ## When to Lower the Crib Mattress
 

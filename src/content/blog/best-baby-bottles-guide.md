@@ -8,6 +8,9 @@ category: "gear"
 author: "Vega Lin"
 image: "https://images.pexels.com/photos/6624450/pexels-photo-6624450.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750"
 tags: ["baby bottles", "baby feeding", "colic", "breastfeeding", "formula feeding", "baby gear"]
+gear:
+  heading: "A starter bottle set and a sterilizer"
+  asins: ["B01N34NNJK", "B089QWNQXC"]
 ---
 
 The best baby bottle is the one your baby accepts, but a safe default is a BPA-free polypropylene (PP) or glass bottle with a slow-flow, wide-base nipple: plastic is light, cheap ($5 to $12), and accepted by daycares, while glass never leaches and stays clear (add a silicone sleeve so it survives drops). Breastfed babies do best with a wide-base, slow-flow nipple and paced feeding, and babies with gas or colic benefit from an anti-colic vent system. If you are switching between breast and bottle, see our [bottle feeding tips for breastfed babies](/blog/bottle-feeding-tips-breastfed-babies/).
@@ -104,6 +107,8 @@ Regardless of which bottle you use, these feeding practices can reduce air intak
 - Burp baby midway through and after each feeding
 - Use paced bottle feeding technique (described below)
 - Do not shake the bottle vigorously to mix formula -- swirl gently instead
+
+<div data-gear-slot></div>
 
 ## Bottles for Breastfed Babies
 

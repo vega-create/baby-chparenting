@@ -8,6 +8,9 @@ category: "gear"
 author: "Vega Lin"
 image: "https://images.pexels.com/photos/19178588/pexels-photo-19178588.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750"
 tags: ["breast pumps", "breastfeeding", "pumping", "baby feeding", "baby registry", "nursing"]
+gear:
+  heading: "One pump for each way of pumping"
+  asins: ["B00DBKFFJM", "B0006HBS1M", "B07CWK4S5W"]
 ---
 
 Choosing a breast pump is one of the most important gear decisions a breastfeeding parent will make. The right pump supports your milk supply, fits your lifestyle, and makes the pumping experience as comfortable as possible. For storage tips, see our [pumping and storing breast milk guide](/blog/pumping-storing-breast-milk-guide/). The wrong pump can lead to pain, reduced output, and unnecessary frustration.
@@ -276,6 +279,8 @@ If you need a hospital-grade pump, contact your hospital's lactation department 
 ### Best Budget Option
 
 Effective breast pumps exist at every price point. For parents on a tight budget, insurance-covered options are the first choice. Beyond that, quality manual pumps in the $20-$35 range perform well for occasional use, and basic double electric pumps under $80 can serve moderate pumping needs.
+
+<div data-gear-slot></div>
 
 ## Frequently Asked Questions
 

@@ -8,6 +8,7 @@ import EditorialNotice from "../components/EditorialNotice.astro";
 import ArticleByline from "../components/ArticleByline.astro";
 import RelatedArticles from "../components/RelatedArticles.astro";
 import DownloadCard from "../components/DownloadCard.astro";
+import GearPicks from "../components/GearPicks.astro";
 import AdSense from "../components/AdSense.astro";
 import { siteConfig } from "../../site.config";
 
@@ -25,6 +26,7 @@ interface Props {
   headings: { depth: number; slug: string; text: string }[];
   slug: string;
   download?: { file: string; preview: string; title: string; pages: number; wide?: boolean; inside: string[] };
+  gear?: { heading: string; asins: string[] };
 }
 
 const {
@@ -41,6 +43,7 @@ const {
   headings,
   slug,
   download,
+  gear,
 } = Astro.props;
 
 const categoryLabels: Record<string, string> = {
@@ -154,6 +157,18 @@ const articleSchema = {
 
         <slot />
 
+        {/* Amazon 商品卡：先渲染在內文後面，再搬到內文的 data-gear-slot 位置 */}
+        {gear && <GearPicks heading={gear.heading} asins={gear.asins} />}
+        {gear && (
+          <script is:inline>
+            (function () {
+              var picks = document.querySelector(".article-content [data-gear-picks]");
+              var slot = document.querySelector(".article-content [data-gear-slot]");
+              if (picks && slot) slot.parentNode.replaceChild(picks, slot);
+            })();
+          </script>
+        )}
+
         <div
           class="mt-12 p-4 bg-amber-50 border-l-4 border-amber-300 rounded-r-xl text-sm text-[#1E293B] italic"
         >
@@ -170,7 +185,7 @@ const articleSchema = {
 
         <RelatedArticles category={category} currentSlug={slug} limit={3} />
 
-        <PregnancySiteCTA />
+        <PregnancySiteCTA variant={category === "names" ? "names" : "default"} />
       </div>
 
       <aside class="hidden lg:block">

@@ -35,6 +35,8 @@ const blog = defineCollection({
         inside: z.array(z.string()).default([]),
       })
       .optional(),
+    /** Amazon 商品卡；內文的 <div data-gear-slot></div> 是出現的位置 */
+    gear: z.object({ heading: z.string(), asins: z.array(z.string()).min(1).max(4) }).optional(),
     draft: z.boolean().optional().default(false),
   }),
 });
