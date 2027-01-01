@@ -1,8 +1,8 @@
 ---
-title: "Baby-Proofing Your Home: Room-by-Room Checklist"
-description: "A complete room-by-room baby-proofing checklist — when to start, the biggest hidden dangers, and exactly what to secure to keep your crawling, cruising baby safe."
+title: "Baby-Proofing Checklist by Room (Free Printable PDF)"
+description: "Free printable baby-proofing checklist, room by room: what to do before your baby crawls, which gates and covers are safe, and the emergency numbers for your fridge."
 publishDate: 2026-09-15
-lastReviewed: 2026-07-29
+lastReviewed: 2027-01-01
 slug: "baby-proofing-home-checklist"
 category: "gear"
 tags: ["baby proofing", "child safety", "home safety", "crawling", "toddler"]
@@ -10,11 +10,17 @@ author: "Vega Lin"
 authorUrl: "https://baby.chparenting.com/author/vega-lin/"
 image: "https://images.pexels.com/photos/3932930/pexels-photo-3932930.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750"
 draft: false
+download:
+  file: /downloads/baby-proofing-checklist.pdf
+  preview: /images/downloads/baby-proofing-checklist.jpg
+  title: "Baby-Proofing Checklist by Room"
+  pages: 3
+  inside: ["Six things to do before crawling", "Room-by-room boxes, garage and yard included", "Emergency numbers for the fridge", "Fix list and dates to check again"]
 ---
 
 The moment your baby starts moving, your home transforms from a cozy nest into an obstacle course of hidden hazards. Outlets, cords, cabinets, stairs, that wobbly bookshelf — things you never noticed suddenly become risks at your baby's eye level. Baby-proofing isn't about bubble-wrapping your house; it's about removing the serious dangers so you can relax and let your little explorer explore. This room-by-room checklist covers when to start and exactly what to secure, prioritizing the hazards that matter most.
 
-> 📌 **Key Takeaway:** According to the CDC, unintentional injuries in the home — falls, poisoning, choking, drowning, and burns — are a leading cause of injury in young children, and most are preventable. Baby-proof before your baby is mobile (around 6 months), and prioritize the big risks: furniture tip-overs, water, medicines, and small objects.
+> 📌 **Key Takeaway:** Baby-proof before your baby is mobile (around 6 months), and prioritize the big risks: furniture tip-overs, water, medicines, and small objects.
 
 ## When to Start Baby-Proofing
 
@@ -35,19 +41,21 @@ Before the detailed checklist, focus on the hazards most likely to cause serious
   </thead>
   <tbody>
     <tr style="background:#fbf3f3"><td style="padding:8px 14px">Furniture/TV tip-overs</td><td style="padding:8px 14px">Anchor all dressers, bookshelves, and TVs to the wall</td></tr>
-    <tr style="background:#fff"><td style="padding:8px 14px">Water (drowning)</td><td style="padding:8px 14px">Never leave baby alone near any water, even an inch</td></tr>
+    <tr style="background:#fff"><td style="padding:8px 14px">Water (drowning)</td><td style="padding:8px 14px">Stay within arm's reach of any water, and empty buckets right after use</td></tr>
     <tr style="background:#fbf3f3"><td style="padding:8px 14px">Poisoning</td><td style="padding:8px 14px">Lock away medicines, cleaners, and chemicals up high</td></tr>
     <tr style="background:#fff"><td style="padding:8px 14px">Choking</td><td style="padding:8px 14px">Remove small objects; anything that fits through a toilet-paper tube is a hazard</td></tr>
   </tbody>
 </table>
 
-> ⚠️ **Furniture anchoring is non-negotiable:** A child is injured by furniture or TV tip-overs regularly, and these can be fatal. Every dresser, bookshelf, and TV must be anchored to the wall with anti-tip straps or brackets. Babies pull up and climb — assume they will.
+> ⚠️ **Furniture anchoring is non-negotiable:** The U.S. Consumer Product Safety Commission (CPSC) counted 217 tip-over deaths reported from 2013 to mid-2023, and 71 percent were children aged one to three. Every dresser, bookshelf, and TV must be anchored to the wall with anti-tip straps or brackets. Babies pull up and climb — assume they will.
 
 ## Room-by-Room Checklist
 
+The printable version has these boxes plus the laundry, garage, yard and other people's homes. It follows the safety device guide from CPSC and the home safety tips from the American Academy of Pediatrics (AAP).
+
 ### Living Room
 - ✅ Anchor bookshelves, TV stands, and TVs to the wall
-- ✅ Cover electrical outlets
+- ✅ Cover electrical outlets with covers a child can't pull off or choke on
 - ✅ Secure or shorten blind and curtain cords (strangulation risk) — use cordless where possible
 - ✅ Add corner guards to sharp furniture edges (coffee tables)
 - ✅ Remove or secure small decor, coins, and batteries
@@ -57,9 +65,10 @@ Before the detailed checklist, focus on the hazards most likely to cause serious
 - ✅ Use stove knob covers and turn pot handles inward when cooking
 - ✅ Keep hot drinks and appliance cords out of reach
 - ✅ Move cleaning products to a high, locked cabinet
+- ✅ Put an anti-tip bracket on a freestanding stove
 
 ### Bathroom
-- ✅ **Never leave baby alone near water** — babies can drown in an inch
+- ✅ **Never leave baby alone near water**; a bath seat or ring is not a safety device
 - ✅ Use a toilet lock
 - ✅ Store medicines and toiletries locked and up high
 - ✅ Set your water heater to 120°F (49°C) or lower to prevent scald burns
@@ -73,7 +82,8 @@ Before the detailed checklist, focus on the hazards most likely to cause serious
 
 ### Stairs & Hallways
 - ✅ Install safety gates at the top **and** bottom of stairs (hardware-mounted at the top)
-- ✅ Ensure banister railings are close enough together that a head can't fit through
+- ✅ Skip accordion gates, old V-shaped gates and pet gates, which can trap a child or give way
+- ✅ Use window guards, or limit openings to 4 inches; a screen won't stop a fall
 - ✅ Keep pathways clear
 
 ### Everywhere
@@ -81,13 +91,14 @@ Before the detailed checklist, focus on the hazards most likely to cause serious
 - ✅ Door-knob covers or locks on rooms with hazards
 - ✅ Secure loose cords (electrical, charger, blind)
 - ✅ Check floors constantly for small choking hazards
+- ✅ Smoke alarms on every level, in each bedroom and outside sleeping areas, plus a carbon monoxide alarm outside the bedrooms
 - ✅ Post the Poison Control number: **1-800-222-1222** (US)
 
 ## Don't Forget the "Invisible" Dangers
 
 A few hazards parents commonly overlook:
 
-- **Button batteries** — in remotes, toys, and cards; swallowing one can be fatal within hours
+- **Button batteries** — in remotes, toys, and cards; one stuck in the throat can cause severe damage in 2 hours. Call the National Battery Ingestion Hotline, 1-800-498-8666, and go to the emergency room
 - **Magnets** — small high-powered magnets are extremely dangerous if swallowed
 - **Laundry pods** — colorful and toxic; keep locked up
 - **Houseplants** — some are poisonous
@@ -109,7 +120,7 @@ Anchoring furniture and TVs to the wall is arguably the most critical, because t
 
 ### Do I really need safety gates?
 
-If you have stairs, yes — safety gates at the top and bottom prevent dangerous falls, which are a leading home injury for babies. Use a hardware-mounted gate at the top of stairs for maximum security. Gates also help section off rooms with hazards, giving your baby a safe zone to explore.
+If you have stairs, yes — safety gates at the top and bottom prevent falls. CPSC says only a gate that screws into the wall belongs at the top. Gates also help section off rooms with hazards, giving your baby a safe zone to explore.
 
 ### Are outlet covers enough for electrical safety?
 
@@ -117,7 +128,7 @@ Outlet covers are a good start, but complete electrical safety also means securi
 
 ### How do I baby-proof against button batteries and magnets?
 
-Keep all button batteries and small magnets completely out of reach and secured — swallowing either can cause severe, rapid internal injury. Check that battery compartments in remotes, toys, and gadgets are screwed shut. If you suspect your child swallowed a battery or magnet, seek emergency care immediately; it's a true emergency.
+Keep all button batteries and small magnets completely out of reach and secured — swallowing either can cause severe, rapid internal injury. Check that battery compartments in remotes, toys, and gadgets are screwed shut. If you suspect your child swallowed a battery or magnet, go to the emergency room right away. For a battery, also call the National Battery Ingestion Hotline at 1-800-498-8666.
 
 ## The Bottom Line
 
@@ -135,10 +146,12 @@ Crawl through your home at baby level this weekend and tackle the big risks firs
 
 ## References
 
-- Centers for Disease Control and Prevention (2024). "[Child Safety and Injury Prevention](https://www.cdc.gov/child-injury/)."
-- American Academy of Pediatrics (2024). "[Childproofing Your Home](https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Childproofing-Your-Home.aspx)." HealthyChildren.org.
-- U.S. Consumer Product Safety Commission (2024). "[Anchor It! Furniture Tip-Over Prevention](https://www.cpsc.gov/anchorit)."
-- Safe Kids Worldwide (2024). "[Home Safety Tips](https://www.safekids.org/)."
+- U.S. Consumer Product Safety Commission. "[Childproofing Your Home](https://www.cpsc.gov/safety-education/safety-guides/kids-and-babies/Childproofing-Your-Home)."
+- U.S. Consumer Product Safety Commission (2026). "[CPSC Urges Fans: Anchor TVs and Furniture](https://www.cpsc.gov/Newsroom/News-Releases/2026/CPSC-Urges-Fans-Anchor-TVs-and-Furniture-Before-Super-Bowl-LX)." Source of the tip-over figures.
+- U.S. Consumer Product Safety Commission. "[Baby Safety Checklist](https://www.cpsc.gov/s3fs-public/206%20Baby%20Safety%20Checklist_web_enNEW.pdf)."
+- National Capital Poison Center. "[Swallowed a Button Battery?](https://www.poison.org/battery)"
+- American Academy of Pediatrics. "[Home Safety: Tips for Families With Young Children](https://www.healthychildren.org/English/safety-prevention/at-home/Pages/home-safety-heres-how.aspx)." HealthyChildren.org.
+- American Academy of Pediatrics. "[Childproofing Your Home](https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Childproofing-Your-Home.aspx)." HealthyChildren.org.
 
 <script type="application/ld+json">
 {
@@ -164,10 +177,10 @@ Crawl through your home at baby level this weekend and tackle the big risks firs
     {
       "@type": "BlogPosting",
       "@id": "https://baby.chparenting.com/blog/baby-proofing-home-checklist#article",
-      "headline": "Baby-Proofing Your Home: Room-by-Room Checklist",
-      "description": "A complete room-by-room baby-proofing checklist — when to start, the biggest hidden dangers, and exactly what to secure to keep your crawling, cruising baby safe.",
+      "headline": "Baby-Proofing Checklist by Room (Free Printable PDF)",
+      "description": "Free printable baby-proofing checklist, room by room: what to do before your baby crawls, which gates and covers are safe, and the emergency numbers for your fridge.",
       "datePublished": "2026-09-15T00:00:00+08:00",
-      "dateModified": "2026-09-15T00:00:00+08:00",
+      "dateModified": "2027-01-01T00:00:00+08:00",
       "author": { "@id": "https://baby.chparenting.com/author/vega-lin#person" },
       "publisher": { "@id": "https://baby.chparenting.com#organization" },
       "image": { "@type": "ImageObject", "url": "https://images.pexels.com/photos/3932930/pexels-photo-3932930.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750", "width": 1200, "height": 630 },
@@ -183,7 +196,7 @@ Crawl through your home at baby level this weekend and tackle the big risks firs
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://baby.chparenting.com" },
         { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://baby.chparenting.com/blog" },
-        { "@type": "ListItem", "position": 3, "name": "Baby-Proofing Your Home: Room-by-Room Checklist", "item": "https://baby.chparenting.com/blog/baby-proofing-home-checklist" }
+        { "@type": "ListItem", "position": 3, "name": "Baby-Proofing Checklist by Room (Free Printable PDF)", "item": "https://baby.chparenting.com/blog/baby-proofing-home-checklist" }
       ]
     },
     {
@@ -192,9 +205,9 @@ Crawl through your home at baby level this weekend and tackle the big risks firs
       "mainEntity": [
         { "@type": "Question", "name": "When should I start baby-proofing?", "acceptedAnswer": { "@type": "Answer", "text": "Start around 6 months, before your baby is crawling and pulling up. Babies become mobile faster than parents expect, so it's better to prepare early than to react after a scary moment. Anchoring furniture, covering outlets, and securing hazards ahead of time lets you relax as your baby starts to explore." } },
         { "@type": "Question", "name": "What is the most important baby-proofing step?", "acceptedAnswer": { "@type": "Answer", "text": "Anchoring furniture and TVs to the wall is arguably the most critical, because tip-overs can be fatal and babies inevitably pull up and climb. Alongside that, securing water areas, locking away medicines and chemicals, and removing choking hazards address the risks most likely to cause serious harm." } },
-        { "@type": "Question", "name": "Do I really need safety gates?", "acceptedAnswer": { "@type": "Answer", "text": "If you have stairs, yes — safety gates at the top and bottom prevent dangerous falls, which are a leading home injury for babies. Use a hardware-mounted gate at the top of stairs for maximum security. Gates also help section off rooms with hazards, giving your baby a safe zone to explore." } },
+        { "@type": "Question", "name": "Do I really need safety gates?", "acceptedAnswer": { "@type": "Answer", "text": "If you have stairs, yes — safety gates at the top and bottom prevent falls. CPSC says only a gate that screws into the wall belongs at the top. Gates also help section off rooms with hazards, giving your baby a safe zone to explore." } },
         { "@type": "Question", "name": "Are outlet covers enough for electrical safety?", "acceptedAnswer": { "@type": "Answer", "text": "Outlet covers are a good start, but complete electrical safety also means securing dangling cords, keeping appliances and chargers out of reach, and covering power strips. Sliding outlet covers that self-close are more effective than small plug-in caps, which can become choking hazards themselves." } },
-        { "@type": "Question", "name": "How do I baby-proof against button batteries and magnets?", "acceptedAnswer": { "@type": "Answer", "text": "Keep all button batteries and small magnets completely out of reach and secured — swallowing either can cause severe, rapid internal injury. Check that battery compartments in remotes, toys, and gadgets are screwed shut. If you suspect your child swallowed a battery or magnet, seek emergency care immediately; it's a true emergency." } }
+        { "@type": "Question", "name": "How do I baby-proof against button batteries and magnets?", "acceptedAnswer": { "@type": "Answer", "text": "Keep all button batteries and small magnets completely out of reach and secured — swallowing either can cause severe, rapid internal injury. Check that battery compartments in remotes, toys, and gadgets are screwed shut. If you suspect your child swallowed a battery or magnet, go to the emergency room right away. For a battery, also call the National Battery Ingestion Hotline at 1-800-498-8666." } }
       ]
     }
   ]
