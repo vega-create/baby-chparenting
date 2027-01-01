@@ -16,13 +16,15 @@ s.section("By weight: about 2.5 oz of formula per pound of body weight in 24 hou
 rows = []
 for lb in range(6, 14):
     oz = min(lb * 2.5, 32); top = lb * 2.5 >= 32
-    rows.append([f"{lb} lb" + (" or more" if top else ""), f"{lb * 0.4536:.1f} kg", f"{oz:g} oz" + ("  (upper limit)" if top else ""), f"{round(oz * 29.57 / 10) * 10} ml", f"{oz / 8:.1f} oz", f"{oz / 6:.1f} oz"])
+    rows.append([f"{lb} lb" + (" or more" if top else ""), f"{lb * 0.4536:.1f} kg", f"{oz:g} oz" + ("  (upper limit)" if top else ""), ("960 ml" if top else f"{round(oz * 29.57 / 10) * 10} ml"), f"{oz / 8:.1f} oz", f"{oz / 6:.1f} oz"])
 s.table([("Baby's weight", 12), ("In kg", 10), ("Formula in 24 hours", 22), ("In ml", 12), ("Per bottle,\n8 feeds a day", 16), ("Per bottle,\n6 feeds a day", 16)], rows, h=15.5, head_h=24)
-s.section("By age: typical bottle size and number of feeds")
-age = [("0 to 2 weeks", "1 to 2 oz", "8 to 12", "every 2 to 3 hours"), ("2 to 4 weeks", "2 to 3 oz", "8 to 10", "every 2 to 3 hours"), ("1 to 2 months", "3 to 4 oz", "7 to 8", "every 2.5 to 3.5 hours"),
-       ("2 to 4 months", "4 to 5 oz", "6 to 7", "every 3 to 4 hours"), ("4 to 6 months", "5 to 6 oz", "5 to 6", "every 3 to 4 hours"), ("6 to 9 months", "6 to 7 oz", "4 to 5", "every 4 to 5 hours"), ("9 to 12 months", "7 to 8 oz", "3 to 4", "every 4 to 6 hours")]
-s.table([("Age", 18), ("Per feed", 16), ("Feeds in 24 hours", 18), ("About how often", 24)], [list(a) for a in age], h=15.5)
-s.note("Good to know", "Most babies should not go over about 32 oz (960 ml) of formula in 24 hours. Breastfed babies are different: intake stays near 25 oz a day from about 1 to 6 months. Call your pediatrician if your baby is not gaining weight, has far fewer wet diapers than usual, or regularly wants much more or much less than this chart.")
+s.section("By age: what the American Academy of Pediatrics describes")
+s.table([("Age", 22), ("Per feed", 30), ("How often", 40)],
+        [["First week", "no more than about 1 to 2 oz (30 to 60 ml)", "on demand, whenever baby shows hunger"],
+         ["End of the first month", "at least 3 to 4 oz (up to 120 ml)", "about every 3 to 4 hours"],
+         ["By 6 months", "6 to 8 oz (180 to 240 ml)", "4 or 5 feedings in 24 hours"]], h=16.5)
+s.note("Good to know", "A baby should usually drink no more than an average of about 32 oz (960 ml) of formula in 24 hours. In the first few weeks, if your baby sleeps longer than 4 to 5 hours and starts missing feedings, wake them and offer a bottle. If your baby consistently seems to want more or less than the amounts on this chart, talk with your pediatrician.")
+s.para("Per-bottle columns are the 24-hour amount divided by the number of feeds. Every number on this page comes from the source below.", 8.6, s.soft); s.gap(5)
 s.sources([AAP_FEED]); s.end(1, N); s.save(); preview(pdf, f"{I}/formula-feeding-chart.jpg")
 
 # ---------- 2. Fever temperature chart ----------
@@ -30,7 +32,7 @@ pdf = f"{D}/baby-fever-temperature-chart.pdf"
 s = Sheet(pdf, "Baby Fever Temperature Chart: Fahrenheit and Celsius", SITE, MAIN, TINT)
 s.head("Baby Fever Temperature Chart", "Fahrenheit and Celsius side by side, with the fever line marked. For a baby under 3 months, every reading at or above the fever line means call now.")
 fs = [97.0 + 0.2 * i for i in range(0, 46)]          # 97.0 to 106.0
-def zone(f): return "Not a fever" if f < 100.4 else ("Fever" if f < 104 else "High fever: call")
+def zone(f): return "Not a fever" if f < 100.4 else ("Fever" if f < 104.05 else "Above 104 °F (40 °C)")
 cells = [[f"{f:.1f} °F", f"{(f - 32) * 5 / 9:.1f} °C", zone(f)] for f in fs]
 half = 23; top = s.y; gap = 14; colw = (s.w - gap) / 2
 for side in range(2):
@@ -41,7 +43,7 @@ for side in range(2):
     y -= 17
     for r in cells[side * half:(side + 1) * half]:
         f = float(r[0].split()[0])
-        if f >= 104: s.c.setFillColor(HexColor("#fbe0e6")); s.c.rect(x0, y - 15, colw, 15, stroke=0, fill=1)
+        if f > 104.05: s.c.setFillColor(HexColor("#fbe0e6")); s.c.rect(x0, y - 15, colw, 15, stroke=0, fill=1)
         elif f >= 100.4: s.c.setFillColor(HexColor("#fbeed5")); s.c.rect(x0, y - 15, colw, 15, stroke=0, fill=1)
         bold = abs(f - 100.4) < .01
         s.text(x0 + 6, y - 10.5, r[0], B if bold else S, 9); s.text(x0 + colw * .34, y - 10.5, r[1], B if bold else S, 9)
@@ -49,11 +51,16 @@ for side in range(2):
         s.c.setStrokeColor(s.line); s.c.setLineWidth(.6); s.c.line(x0, y - 15, x0 + colw, y - 15); y -= 15
 s.y = top - 17 - half * 15 - 12
 s.section("When to call the pediatrician")
-s.checks(["Under 3 months: any temperature of 100.4 °F (38 °C) or higher. Call right away, even if your baby seems fine.",
-          "Any age: a fever that climbs above 104 °F (40 °C) repeatedly.",
-          "Under 2 years: a fever that lasts more than 24 hours. Age 2 and older: more than 3 days.",
-          "Any fever with trouble breathing, a stiff neck, a new rash, repeated vomiting, unusual sleepiness, a seizure, or a baby who looks very ill to you."], 9.1, 3)
-s.para("How your baby looks and acts matters more than the number. A rectal reading with a digital thermometer is the most accurate for babies.", 8.8, s.soft); s.gap(5)
+s.para("Call right away if your child has a fever and:", 9.1, font=B); s.gap(2)
+s.checks(["Is younger than 3 months (12 weeks) with a temperature of 100.4 °F (38.0 °C) or higher.",
+          "Has a temperature that rises above 104 °F (40 °C) repeatedly, at any age.",
+          "Looks very ill, is unusually drowsy or very fussy, or has been in a very hot place such as an overheated car.",
+          "Has a stiff neck, severe headache, severe sore throat or ear pain, trouble breathing, an unexplained rash, repeated vomiting or diarrhea, or has had a seizure.",
+          "Has immune system or heart problems, or takes steroids or other medicines that affect the immune system."], 9, 2.5)
+s.para("Also call if:", 9.1, font=B); s.gap(2)
+s.checks(["Your child still acts sick once the fever is brought down, or seems to be getting worse.",
+          "The fever lasts more than 24 hours in a child younger than 2 years, or more than 3 days in a child 2 or older."], 9, 2.5)
+s.para("A fever is usually 100.4 °F (38 °C) or higher. Rectal readings are the most accurate, especially for babies under 3 months; forehead readings are next.", 8.7, s.soft); s.gap(4)
 s.sources([("American Academy of Pediatrics, HealthyChildren.org: Fever, When to Call the Pediatrician", "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx"),
            ("American Academy of Pediatrics, HealthyChildren.org: How to Take a Child's Temperature", "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/How-to-Take-a-Childs-Temperature.aspx")])
 s.end(1, N); s.save(); preview(pdf, f"{I}/baby-fever-temperature-chart.jpg")
